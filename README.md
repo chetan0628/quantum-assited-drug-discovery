@@ -1,1 +1,4 @@
-# quantum-assited-drug-discovery
+git p# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
